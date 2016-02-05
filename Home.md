@@ -16,4 +16,5 @@ Install npm dependencies:
 `npm install --save-dev`
 
 Run the tests:
+
 `npm test`
